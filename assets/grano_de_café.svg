@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 173.96 131.93">
+  <!-- Generator: Adobe Illustrator 29.8.2, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Degradado_sin_nombre_786);
+        stroke: url(#Degradado_sin_nombre_795);
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+    </style>
+    <radialGradient id="Degradado_sin_nombre_786" data-name="Degradado sin nombre 786" cx="135.7" cy="137.38" fx="135.7" fy="137.38" r="282.98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3d629f"/>
+      <stop offset=".1" stop-color="#2f4c7c"/>
+      <stop offset=".23" stop-color="#213556"/>
+      <stop offset=".36" stop-color="#152136"/>
+      <stop offset=".5" stop-color="#0b121e"/>
+      <stop offset=".65" stop-color="#05080d"/>
+      <stop offset=".81" stop-color="#010203"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <linearGradient id="Degradado_sin_nombre_795" data-name="Degradado sin nombre 795" x1="1.83" y1="66.47" x2="172.13" y2="66.47" gradientUnits="userSpaceOnUse">
+      <stop offset=".26" stop-color="#2c2f77"/>
+      <stop offset=".51" stop-color="#bfe3eb"/>
+    </linearGradient>
+  </defs>
+  <path class="st0" d="M155.1,17.18c2.9.06,5.49,3.33,7.16,5.49,12.79,16.51,10.47,40.84,1.14,58.42-13.54,25.54-52.4,54.71-82.57,44.99-2.1-.68-8.4-2.94-4.38-5.61,2.11-1.41,6.34-2.79,8.9-4.18,13.83-7.52,24.85-19.43,28.29-35.15,2.09-9.55,1.46-19.67,3.72-29.11,3.64-15.2,15.19-27.24,29.69-32.65,1.96-.73,6.1-2.24,8.05-2.19ZM94.88,18.41c-25.12,17.41-50.21,65.92-31.25,94.54,4.73,7.13,7.79,5.24,14.67,2.13,14.91-6.74,27.52-18.3,31.17-34.78,1.96-8.86,1.51-18.18,3.28-27.06,3.22-16.22,14.07-29.23,28.9-36.21,1.24-.59,6.27-2.24,6.66-3.08,1.55-3.35-4.69-4.71-7.03-5.36-5.44-1.5-11.12-1.86-16.75-1.45-10.52.77-21.07,5.32-29.64,11.27ZM59.32,111.97c-8.21-14.92-6.11-32.98-.96-48.55-.72-20.81-13.44-38.21-33.18-44.75-5.77-1.91-7.64-2.65-11.91,2.16-17.05,19.2-11.09,49.78,2.84,68.97,13.53,18.63,36.16,35.18,59.5,37.75-.23-.47-.9-.53-1.4-.96-1.75-1.5-2.59-3.43-1.94-5.71-6.45,1.46-10.23-3.97-12.94-8.9ZM76.56,14.39C63.23,6.07,46.07,2.1,30.8,7.27c-.87.29-3.87,1.42-4.38,1.95-.72.74-.7,2.53.08,3.2.84.73,6.64,2.74,8.35,3.62,14.46,7.49,24.79,21.22,27.27,37.43l4.12-7.98c5.16-8.82,11.1-17.26,18.42-24.43l.27-.7c-2.82-1.94-5.45-4.14-8.37-5.96Z"/>
+</svg>
